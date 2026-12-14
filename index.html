@@ -4,68 +4,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="GodMed Última Milla. Innovación, accesibilidad y logística sanitaria sostenible en Córdoba.">
+<meta name="description" content="GodMed Última Milla. Logística sanitaria inteligente, sostenible y accesible en Córdoba y Andalucía.">
 <title>GodMed Última Milla | Conectamos vidas</title>
 <style>
 :root{
- --azul:#09264c;
- --turquesa:#00bfdc;
- --morado:#a64db8;
- --oscuro:#0b1429;
+--azul:#09264c;
+--turquesa:#00bfdc;
+--morado:#a64db8;
+--oscuro:#0b1429;
 }
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:var(--azul);background:#fff;line-height:1.6}
-header{background:white;padding:12px 6%;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-bottom:1px solid #e6eaf0}
-.logo{width:155px;height:auto;display:block}
-nav{display:flex;gap:25px;flex-wrap:wrap;align-items:center}
+body{margin:0;font-family:Arial,sans-serif;color:var(--azul);background:white;line-height:1.6}
+header{background:white;padding:10px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-bottom:1px solid #e6eaf0}
+.logo{width:180px;height:100px;overflow:hidden;position:relative}
+.logo img{position:absolute;width:380px;max-width:none;left:50%;top:50%;transform:translate(-50%,-34%)}
+nav{display:flex;align-items:center;gap:23px;flex-wrap:wrap}
 nav a{color:var(--azul);font-size:15px;font-weight:bold;text-decoration:none}
 nav a:hover{color:var(--morado)}
-.hero{padding:90px 7%;min-height:530px;color:white;background:radial-gradient(ellipse at top right,#65378f,transparent 55%),radial-gradient(ellipse at bottom left,#076579,transparent 55%),var(--oscuro)}
-.etiqueta{font-size:12px;font-weight:bold;letter-spacing:3px;color:#00859b}
+nav .app-link{background:var(--azul);color:white;padding:12px 20px;border-radius:25px}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:490px;background:linear-gradient(135deg,#0b1429,#292049);color:white}
+.hero-texto{padding:55px 8% 55px 12%}
+.hero-imagen{width:100%;height:100%;min-height:490px;object-fit:cover}
+.etiqueta{font-size:12px;font-weight:bold;letter-spacing:2.5px;color:#007f95}
 .hero .etiqueta,.digital .etiqueta{color:#39dbe6}
-h1{font-size:clamp(42px,6vw,78px);line-height:1.1;margin:24px 0}
+h1{font-size:clamp(36px,4vw,62px);line-height:1.12;margin:20px 0}
 h1 span{background:linear-gradient(90deg,#25d8e5,#ce98ff);background-clip:text;-webkit-background-clip:text;color:transparent}
-.hero p{max-width:680px;font-size:20px;color:#d9e3f3}
-.boton{display:inline-block;background:linear-gradient(110deg,#007b92,#8644b0);padding:15px 25px;border-radius:28px;color:white;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin:8px 8px 8px 0;font-size:15px}
+.hero p{font-size:18px;color:#d9e3f3}
+.boton{display:inline-block;background:linear-gradient(110deg,#007b92,#8644b0);padding:14px 24px;border-radius:28px;color:white;text-decoration:none;font-weight:bold;border:0;cursor:pointer;margin:8px 8px 8px 0;font-size:15px}
 .boton:hover{filter:brightness(1.15)}
 .secundario{background:transparent;border:1px solid #ffffff80}
 section{padding:65px 7%}
-h2{font-size:clamp(28px,4vw,44px);line-height:1.2;margin:16px 0}
+h2{font-size:clamp(28px,3vw,42px);line-height:1.2;margin:16px 0}
 .descripcion{max-width:850px;color:#52647d;font-size:18px}
 .claro{background:#f3f7fb}
-.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:30px}
-.tarjeta{background:white;padding:30px;border-radius:20px;border:1px solid #e0e7f0;box-shadow:0 8px 25px #09264c09;transition:transform .2s}
+.centrado{text-align:center}
+.centrado .descripcion{margin:auto}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;margin-top:35px}
+.tarjeta{background:white;border-radius:18px;border:1px solid #e0e7f0;box-shadow:0 8px 25px #09264c0d;overflow:hidden;transition:transform .2s}
 .tarjeta:hover{transform:translateY(-5px);border-color:#00bfdc}
-.icono{font-size:40px}
-.tarjeta h3{font-size:22px;margin:12px 0;color:#09264c}
+.tarjeta img{width:100%;height:235px;object-fit:cover;display:block}
+.contenido{padding:25px}
+.tarjeta h3{font-size:22px;margin:8px 0;color:#09264c}
 .tarjeta p{color:#52647d}
+.icono{font-size:35px}
+.dos-columnas{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.foto{width:100%;border-radius:20px;display:block}
 .valores{background:linear-gradient(110deg,#edfaff,#f6effb)}
 .digital{background:linear-gradient(135deg,#09264c,#32204d);color:white}
 .digital .descripcion{color:#d9e3f3}
-.app-layout{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .telefono{width:100%;max-width:350px;margin:auto;background:#fff;color:#09264c;border:9px solid #172238;border-radius:36px;padding:24px;box-shadow:0 20px 50px #0005}
-.telefono img{width:110px;display:block;margin:auto}
+.telefono .logo{margin:auto;width:150px;height:90px}
+.telefono .logo img{width:320px}
 .telefono button{display:block;width:100%;border:0;border-radius:12px;background:#edf3fa;color:#09264c;padding:15px;margin:10px 0;text-align:left;font-size:15px;font-weight:bold;cursor:pointer}
 .telefono button:hover{background:#d9f4f8}
 #resultado{background:#e8f7f9;padding:16px;border-radius:12px;font-size:14px}
 footer{background:#08152b;color:#d3ddec;padding:40px 7%;font-size:14px}
 footer a{color:#70e1ee}
 .aviso{font-size:12px;color:#b8c5db}
-@media(max-width:700px){
- header{justify-content:center}
- nav{justify-content:center;gap:14px}
- nav a{font-size:13px}
- .hero{padding:65px 6%}
- .app-layout{grid-template-columns:1fr}
- section{padding:45px 6%}
+a:focus-visible,button:focus-visible{outline:3px solid #00bfdc;outline-offset:4px}
+@media(max-width:800px){
+header{justify-content:center}
+nav{justify-content:center;gap:14px}
+nav a{font-size:13px}
+.hero,.dos-columnas{grid-template-columns:1fr}
+.hero-texto{padding:45px 7%}
+.hero-imagen{min-height:0;height:320px}
+section{padding:45px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
-<a href="#inicio">
-<img class="logo marca" src="logo-godmed.png" alt="GodMed Última Milla S.R.L.L.">
+<a href="#inicio" aria-label="GodMed, inicio">
+<div class="logo">
+<img src="Logotipo GodMed de última milla (1).png" alt="GodMed Última Milla S.R.L.L.">
+</div>
 </a>
 <nav>
 <a href="#inicio">Inicio</a>
@@ -73,106 +87,143 @@ footer a{color:#70e1ee}
 <a href="#servicios">Servicios</a>
 <a href="#tecnologia">Tecnología</a>
 <a href="#cobertura">Cobertura</a>
-<a href="#app">APP GodMed</a>
+<a class="app-link" href="#app">APP GodMed</a>
 </nav>
 </header>
 
 <main>
 
 <div class="hero" id="inicio">
+<div class="hero-texto">
 <div class="etiqueta">INNOVACIÓN · SALUD · CONECTIVIDAD</div>
 <h1>Acercamos la salud.<br><span>Conectamos vidas.</span></h1>
-<p>Una nueva forma de entender la logística sanitaria de última milla. Tecnología, sostenibilidad y compromiso con las personas.</p>
+<p>Logística sanitaria inteligente, sostenible y accesible. Tecnología al servicio de las personas.</p>
 <a class="boton" href="#servicios">Descubre GodMed</a>
 <a class="boton secundario" href="#app">Explora nuestra APP</a>
 </div>
+<img class="hero-imagen" src="portada-godmed.jpg" alt="Propuesta conceptual de la flota tecnológica de GodMed">
+</div>
 
 <section id="nosotros">
+<div class="dos-columnas">
+<img class="foto" src="entrega-godmed.jpg" alt="Representación de una entrega sanitaria a domicilio" loading="lazy">
+<div>
 <div class="etiqueta">NUESTRA IDENTIDAD</div>
-<h2>La distancia no debería ser una barrera para la salud.</h2>
-<p class="descripcion">GodMed Última Milla es un proyecto empresarial de logística sanitaria que nace en Córdoba con el objetivo de mejorar la accesibilidad a los medicamentos y acercar los servicios sanitarios a las personas.</p>
-<p class="descripcion">Nuestra propuesta está especialmente orientada a personas mayores, pacientes con movilidad reducida, cuidadores y habitantes de zonas rurales.</p>
+<h2>Más cerca de quienes más lo necesitan.</h2>
+<p class="descripcion">GodMed Última Milla nace en Córdoba como un proyecto de logística sanitaria orientado a mejorar la accesibilidad a los medicamentos.</p>
+<p class="descripcion">Especialmente pensado para personas mayores, pacientes con movilidad reducida, cuidadores y habitantes de zonas rurales.</p>
+<a class="boton" href="#servicios">Conoce nuestros servicios</a>
+</div>
+</div>
 </section>
 
 <section id="servicios" class="claro">
+<div class="centrado">
 <div class="etiqueta">NUESTRAS SOLUCIONES</div>
 <h2>Un servicio pensado para ti.</h2>
+<p class="descripcion">Una propuesta logística adaptada a las necesidades de cada persona.</p>
+</div>
 <div class="tarjetas">
 <article class="tarjeta">
+<div class="contenido">
 <div class="icono">🏠</div>
 <h3>Entrega a domicilio</h3>
-<p>Propuesta de transporte sanitario desde establecimientos autorizados hasta el domicilio del usuario.</p>
+<p>Propuesta de transporte desde establecimientos autorizados hasta el domicilio del usuario.</p>
+</div>
 </article>
 <article class="tarjeta">
+<div class="contenido">
 <div class="icono">📅</div>
 <h3>Entregas programadas</h3>
 <p>Planificación de entregas adaptada a las necesidades de los usuarios y sus cuidadores.</p>
+</div>
 </article>
 <article class="tarjeta">
+<div class="contenido">
 <div class="icono">📍</div>
 <h3>Accesibilidad rural</h3>
-<p>Soluciones logísticas destinadas a reducir las barreras geográficas.</p>
+<p>Soluciones orientadas a reducir las barreras geográficas en el acceso a la salud.</p>
+</div>
 </article>
 </div>
 </section>
 
 <section id="tecnologia">
+<div class="centrado">
 <div class="etiqueta">INNOVACIÓN Y SOSTENIBILIDAD</div>
-<h2>La tecnología al servicio de las personas.</h2>
+<h2>El futuro de la logística sanitaria.</h2>
+<p class="descripcion">Tres propuestas tecnológicas, un mismo compromiso: acercar la salud a las personas.</p>
+</div>
 <div class="tarjetas">
 <article class="tarjeta">
-<div class="icono">🛵</div>
+<img src="moto-godmed.jpg" alt="Concepto de moto eléctrica GodMed" loading="lazy">
+<div class="contenido">
 <h3>Movilidad eléctrica</h3>
-<p>Distribución urbana orientada a reducir el impacto ambiental.</p>
+<p>Distribución urbana orientada a reducir el impacto ambiental y mejorar la eficiencia logística.</p>
+</div>
 </article>
 <article class="tarjeta">
-<div class="icono">🚁</div>
-<h3>Drones</h3>
-<p>Propuesta de transporte aéreo para futuras operaciones en zonas de difícil acceso, sujeta a las autorizaciones correspondientes.</p>
+<img src="dron-godmed.jpg" alt="Concepto de dron sanitario GodMed" loading="lazy">
+<div class="contenido">
+<h3>Drones sanitarios</h3>
+<p>Propuesta de transporte aéreo para zonas de difícil acceso, sujeta a las autorizaciones correspondientes.</p>
+</div>
 </article>
 <article class="tarjeta">
-<div class="icono">🤖</div>
+<img src="robot-godmed.jpg" alt="Concepto de vehículo autónomo GodMed" loading="lazy">
+<div class="contenido">
 <h3>Vehículos autónomos</h3>
-<p>Innovación tecnológica aplicada a la distribución de última milla.</p>
+<p>Innovación aplicada a los desplazamientos y a la distribución de última milla.</p>
+</div>
 </article>
 </div>
 </section>
 
 <section class="valores">
+<div class="centrado">
 <div class="etiqueta">NUESTRO COMPROMISO</div>
 <h2>Mucho más que logística.</h2>
+</div>
 <div class="tarjetas">
 <article class="tarjeta">
+<div class="contenido">
 <h3>Seguridad</h3>
 <p>Compromiso con la trazabilidad y la protección de los envíos.</p>
+</div>
 </article>
 <article class="tarjeta">
+<div class="contenido">
 <h3>Accesibilidad</h3>
 <p>Una propuesta centrada en las personas y sus necesidades.</p>
+</div>
 </article>
 <article class="tarjeta">
+<div class="contenido">
 <h3>Sostenibilidad</h3>
 <p>Movilidad responsable e innovación medioambiental.</p>
+</div>
 </article>
 </div>
 </section>
 
-<section id="cobertura">
+<section id="cobertura" class="centrado">
 <div class="etiqueta">CERCA DE TI</div>
 <h2>Desde Córdoba hacia Andalucía.</h2>
 <p class="descripcion">El proyecto contempla una primera fase de implantación en Córdoba y una futura expansión progresiva por Andalucía.</p>
 </section>
 
 <section id="app" class="digital">
-<div class="app-layout">
+<div class="dos-columnas">
 <div>
 <div class="etiqueta">GODMED DIGITAL</div>
 <h2>Tu salud, a un clic de distancia.</h2>
-<p class="descripcion">Descubre cómo podría funcionar nuestra futura aplicación. Una experiencia digital sencilla, intuitiva y accesible.</p>
-<p>Prueba los botones de la aplicación de demostración.</p>
+<p class="descripcion">Una experiencia digital sencilla, intuitiva y accesible. Solicita, programa y consulta tus entregas desde una misma aplicación de demostración.</p>
+<p>Prueba nuestro prototipo interactivo.</p>
 </div>
 <div class="telefono">
-<img class="marca" src="logo-godmed.png" alt="GodMed">
+<div class="logo">
+<img src="Logotipo GodMed de última milla (1).png" alt="GodMed">
+</div>
 <h3>¡Bienvenido a GodMed!</h3>
 <p>¿Cómo podemos ayudarte?</p>
 <button onclick="mostrar('solicitar')">📦 Solicitar entrega</button>
@@ -184,47 +235,23 @@ footer a{color:#70e1ee}
 </div>
 </section>
 
-<section id="colaboradores" class="claro">
+<section id="colaboradores" class="claro centrado">
 <div class="etiqueta">ALIANZAS ESTRATÉGICAS</div>
-<h2>Construyendo una red de colaboración.</h2>
+<h2>Juntos llegamos más lejos.</h2>
 <p class="descripcion">GodMed plantea establecer futuras colaboraciones con farmacias, instituciones sanitarias y entidades sociales para mejorar la accesibilidad y la eficiencia logística.</p>
 </section>
 
 </main>
 
 <footer>
-<h3>GodMed Última Milla</h3>
-<p>Innovación tecnológica y compromiso social.</p>
+<h3>GodMed Última Milla S.R.L.L.</h3>
+<p>Acercamos la salud. Conectamos vidas.</p>
 <p>Córdoba · Andalucía · España</p>
 <p><a href="#inicio">Volver al inicio</a></p>
-<p class="aviso">Proyecto académico de Marketing y Publicidad. Empresa y servicios en fase conceptual. Esta web no realiza ventas, entregas reales ni recoge datos sanitarios. Todas las operaciones de la APP son simulaciones.</p>
+<p class="aviso">Proyecto académico de Marketing y Publicidad. Empresa y servicios en fase conceptual. Las imágenes son representaciones publicitarias generadas mediante inteligencia artificial. Esta web no realiza ventas, entregas reales ni recoge datos sanitarios. Todas las operaciones de la APP son simulaciones.</p>
 </footer>
 
 <script>
-const archivosLogo=[
-"logo-godmed.png",
-"Logotipo GodMed de última milla (1).webp",
-"Logotipo GodMed de última milla.webp",
-"Logotipo GodMed de última milla (1).png",
-"Logotipo GodMed de última milla.png"
-];
-
-document.querySelectorAll(".marca").forEach(img=>{
-let intento=0;
-function siguiente(){
-intento++;
-if(intento<archivosLogo.length){
-img.src=archivosLogo[intento];
-}else{
-img.removeEventListener("error",siguiente);
-}
-}
-img.addEventListener("error",siguiente);
-if(img.complete && img.naturalWidth===0){
-siguiente();
-}
-});
-
 function mostrar(opcion){
 const mensajes={
 solicitar:"Solicitud ficticia GM-0001 generada. No se ha realizado ningún pedido real.",
