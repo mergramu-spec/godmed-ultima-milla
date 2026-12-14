@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GodMed Última Milla. Proyecto de innovación en logística sanitaria y accesibilidad.">
+<title>GodMed | Última Milla</title>
+<style>
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#080f23;color:white;line-height:1.6}
+header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;border-bottom:1px solid #ffffff20}
+.logo{font-size:32px;font-weight:bold}
+.logo span{color:#30d8df}
+.logo small{display:block;font-size:10px;letter-spacing:5px}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#30d8df}
+.hero{min-height:570px;padding:100px 8%;background:radial-gradient(ellipse at top right,#653a91,transparent 55%),radial-gradient(ellipse at bottom left,#07546b,transparent 50%)}
+.tag{color:#30d8df;letter-spacing:3px;font-size:13px;font-weight:bold}
+h1{font-size:clamp(42px,7vw,85px);line-height:1.08;max-width:950px;margin:25px 0}
+h1 span{background:linear-gradient(90deg,#30d8df,#c394ff);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero p{max-width:650px;font-size:20px;color:#c5d0e7}
+.btn{display:inline-block;background:linear-gradient(110deg,#007c91,#7943b5);color:white;padding:15px 28px;border-radius:30px;text-decoration:none;font-weight:bold;margin:10px 8px 10px 0;border:1px solid #ffffff30;cursor:pointer;font-size:16px}
+.btn:hover{filter:brightness(1.2)}
+.secondary{background:transparent}
+section{padding:75px 8%}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.2}
+.intro{color:#b8c5dd;max-width:800px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px;margin-top:35px}
+.card{background:#121e36;border:1px solid #ffffff18;padding:32px;border-radius:22px}
+.card:hover{border-color:#30d8df}
+.card .symbol{font-size:40px}
+.card h3{color:#30d8df;font-size:23px}
+.card p{color:#bdc9df}
+.app{background:linear-gradient(130deg,#102b43,#261b46)}
+.phone{max-width:340px;margin:35px auto;background:#f8faff;color:#14213d;padding:25px;border:9px solid #26334c;border-radius:36px}
+.phone button{display:block;width:100%;padding:15px;margin:12px 0;background:#e9edf8;color:#14213d;border:0;border-radius:12px;cursor:pointer;font-weight:bold;font-size:15px}
+.phone button:hover{background:#cceff3}
+#resultado{background:#e2f5f5;padding:15px;border-radius:12px;font-size:14px}
+footer{padding:35px 8%;border-top:1px solid #ffffff20;color:#aab8d2;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">God<span>Med</span><small>ÚLTIMA MILLA</small></div>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#nosotros">Quiénes somos</a>
+<a href="#servicios">Servicios</a>
+<a href="#tecnologia">Tecnología</a>
+<a href="#app">APP GodMed</a>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+<div class="tag">INNOVACIÓN · SALUD · CONECTIVIDAD</div>
+<h1>Acercamos la salud.<br><span>Conectamos vidas.</span></h1>
+<p>Una nueva forma de entender la logística sanitaria de última milla. Tecnología, sostenibilidad y compromiso con las personas.</p>
+<a class="btn" href="#servicios">Descubre GodMed</a>
+<a class="btn secondary" href="#app">Explora nuestra APP</a>
+</div>
+
+<section id="nosotros">
+<div class="tag">NUESTRA ESENCIA</div>
+<h2>La distancia no debería ser una barrera para la salud.</h2>
+<p class="intro">GodMed Última Milla nace como un proyecto de logística sanitaria orientado a mejorar la accesibilidad a los medicamentos, especialmente para personas mayores, pacientes con movilidad reducida y habitantes de zonas rurales.</p>
+<p class="intro">Con Córdoba como punto de partida y una visión de expansión hacia Andalucía, apostamos por una logística más humana, inteligente y sostenible.</p>
+</section>
+
+<section id="servicios">
+<div class="tag">SOLUCIONES GODMED</div>
+<h2>Diseñado para estar más cerca de ti.</h2>
+<div class="cards">
+<article class="card">
+<div class="symbol">🏠</div>
+<h3>Entrega a domicilio</h3>
+<p>Propuesta de transporte de medicamentos desde establecimientos autorizados hasta el domicilio del usuario.</p>
+</article>
+<article class="card">
+<div class="symbol">📅</div>
+<h3>Entregas programadas</h3>
+<p>Planificación logística adaptada a las necesidades de los usuarios y sus cuidadores.</p>
+</article>
+<article class="card">
+<div class="symbol">📍</div>
+<h3>Accesibilidad rural</h3>
+<p>Soluciones orientadas a reducir las barreras geográficas en el acceso a la salud.</p>
+</article>
+</div>
+</section>
+
+<section id="tecnologia">
+<div class="tag">EL FUTURO DE LA LOGÍSTICA</div>
+<h2>Tecnología al servicio de las personas.</h2>
+<div class="cards">
+<article class="card">
+<div class="symbol">🛵</div>
+<h3>Movilidad eléctrica</h3>
+<p>Una propuesta de distribución urbana con menor impacto ambiental.</p>
+</article>
+<article class="card">
+<div class="symbol">🚁</div>
+<h3>Drones</h3>
+<p>Tecnología aérea contemplada para futuras operaciones en zonas de difícil acceso, sujeta a autorizaciones.</p>
+</article>
+<article class="card">
+<div class="symbol">🤖</div>
+<h3>Vehículos autónomos</h3>
+<p>Innovación aplicada a los desplazamientos de última milla.</p>
+</article>
+</div>
+</section>
+
+<section class="app" id="app">
+<div class="tag">GODMED DIGITAL</div>
+<h2>Tu salud, a un clic de distancia.</h2>
+<p class="intro">Descubre cómo podría funcionar nuestra futura aplicación mediante esta demostración interactiva.</p>
+<div class="phone">
+<h2 style="font-size:30px;margin:0">GodMed</h2>
+<p>¿Cómo podemos ayudarte?</p>
+<button onclick="mostrar('solicitud')">📦 Solicitar entrega</button>
+<button onclick="mostrar('programar')">📅 Programar entrega</button>
+<button onclick="mostrar('seguir')">📍 Seguir mi pedido</button>
+<button onclick="mostrar('ayuda')">💬 Atención al usuario</button>
+<div id="resultado" role="status">Selecciona una opción para comenzar la demostración.</div>
+</div>
+</section>
+</main>
+
+<footer>
+<strong>GodMed Última Milla</strong>
+<p>Innovación tecnológica y compromiso social. Córdoba, Andalucía.</p>
+<p>Proyecto académico de Marketing y Publicidad. Web y aplicación de demostración. No realiza entregas reales, ventas de medicamentos ni recoge datos sanitarios.</p>
+</footer>
+
+<script>
+function mostrar(opcion){
+const mensajes={
+solicitud:"Demostración: solicitud ficticia GM-0001 generada. No se ha realizado ningún pedido real.",
+programar:"Demostración: entrega programada para el próximo día hábil.",
+seguir:"Pedido ficticio GM-0001: solicitud recibida, preparación completada, en reparto.",
+ayuda:"Servicio de atención simulado. Para consultas médicas, contacta con tu profesional sanitario."
+};
+document.getElementById("resultado").textContent=mensajes[opcion];
+}
+</script>
+
+</body>
+</html>
